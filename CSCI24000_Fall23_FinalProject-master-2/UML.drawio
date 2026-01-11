@@ -1,0 +1,219 @@
+<mxfile host="65bd71144e">
+    <diagram id="eWIF0KpMFX78AcCY_c4F" name="Page-1">
+        <mxGraphModel dx="2031" dy="787" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="Main Class" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="329" y="100" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="94" style="edgeStyle=none;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="4" target="90" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="329" y="130" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="75" style="edgeStyle=none;html=1;shadow=0;endArrow=diamond;endFill=1;entryX=0.104;entryY=-0.11;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" parent="1" source="5" target="18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="542" y="360" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="76" style="edgeStyle=none;html=1;" parent="1" source="5" target="15" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="320" y="249.9999999999999" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="79" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;shadow=0;endArrow=classicThin;endFill=1;" parent="1" source="5" target="42" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="Methods:&lt;br&gt;void main();" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="330" y="190" width="119" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" value="Data_Handler&amp;nbsp;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="345" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="Methods :&amp;nbsp;&lt;br&gt;Void saveLog()&lt;br&gt;Void loadLog()" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="435" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="17" value="" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="375" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="People" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="360" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="Owner&amp;nbsp;&lt;br&gt;Manager&amp;nbsp;&lt;br&gt;Costumer" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="390" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="Methods:&amp;nbsp;&lt;br&gt;Void personIs()" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="501" y="450" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="50" style="edgeStyle=none;html=1;endArrow=diamond;endFill=1;dashed=1;" parent="1" source="24" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="501" y="480" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="24" value="Member" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="520" width="200" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer rewardPoints&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer Movie&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer rewardsPin&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; String Name&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; transient Scanner cosInputScanner&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="549" width="230" height="101" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; public void start()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public String setCustomerName()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public String getCustomerName()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Integer setCostumerPin()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Integer getCostumerPin()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void createCustomer()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void updatePoints(Integer points)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void usePoints(Integer points)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void getTotalPoints()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Integer getRewardPoints()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="650" width="230" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="27" value="ENUM : Motivaters" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="530" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="28" value="POWERNAP&lt;br&gt;CHATTING&lt;br&gt;WALK&amp;nbsp;&lt;br&gt;WATCH_MOVIE" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="560" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" style="edgeStyle=none;html=1;" parent="1" source="30" target="28" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="49" style="edgeStyle=none;html=1;endArrow=diamond;endFill=1;dashed=1;" parent="1" source="30" target="20" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="440" y="480" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="30" value="Employees" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="905" width="210" height="37" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="&lt;div&gt;&amp;nbsp; &amp;nbsp;protected Integer balenceSold&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;protected String name&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;protected Integer pin&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;transient Scanner employeeInput&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;protected Integer fatigueLevel&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;protected String fatigue&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;protected String employeeType&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="935" width="250" height="147" as="geometry"/>
+                </mxCell>
+                <mxCell id="32" value="&lt;div&gt;&amp;nbsp; &amp;nbsp;public String setName()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;public String getName()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;public Integer setPin()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;public Integer getPin()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;public String viewFatigueLevel(Integer fatigueLev)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;public Integer getFatigueLevel()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;public void CreateEmployee()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="1084" width="250" height="148" as="geometry"/>
+                </mxCell>
+                <mxCell id="51" style="edgeStyle=none;html=1;endArrow=diamond;endFill=1;dashed=1;" parent="1" source="34" target="20" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" value="Owner" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="600" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="35" value="theaters" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="630" width="120" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="36" value="Methods:&lt;br&gt;Void addTheater()&lt;br&gt;Void removeTheater()&lt;br&gt;&amp;nbsp;Void viewFatigue()&lt;br&gt;Void viewSales()&lt;br&gt;Void viewDemand()&lt;br&gt;Void rankEmpolyees()&lt;br&gt;Void encorageEmpolyees(Int fatugie)" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="580" y="710" width="210" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="64" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;endArrow=diamond;endFill=1;" parent="1" source="37" target="31" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="37" value="Manager" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="120" y="820" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="84" style="edgeStyle=none;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;shadow=0;dashed=1;endArrow=diamond;endFill=1;" parent="1" source="40" target="65" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="85" style="edgeStyle=none;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;shadow=0;dashed=1;endArrow=diamond;endFill=1;" parent="1" source="40" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="250.00000000000023" y="870" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="86" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;shadow=0;dashed=1;endArrow=diamond;endFill=1;" parent="1" source="40" target="74" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="40" value="Interface 2 : Employee Attributes" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="668" y="850" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="41" value="Methods:&amp;nbsp;&lt;br&gt;Void addSales()&lt;br&gt;Void incresaseFautgiue()&lt;br&gt;Void decreaseFautigue()&lt;br&gt;Integer getSales()&lt;br&gt;String getFautgieLevel()" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="648" y="880" width="170" height="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="42" value="Input Class" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="330" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="43" value="Scanner inputScanner&lt;br&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="360" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="44" value="Methods&lt;br&gt;Genaric scanText()" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="320" y="420" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="88" style="edgeStyle=none;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;shadow=0;endArrow=classic;endFill=1;" parent="1" source="45" target="62" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="89" style="edgeStyle=none;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;shadow=0;endArrow=classic;endFill=1;" parent="1" source="45" target="67" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="45" value="Movies&amp;nbsp;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="1340" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="46" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; private Languages language&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Guidence guideRatings&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Genre genre&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private String title&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer tickets&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; transient Scanner inputInt&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer langNum&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer guideNum&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer genreNum&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="1370" width="210" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="47" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; public void createMovie()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Languages setLanguages()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Languages getLanguages()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Guidence setGuide()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Guidence getGuide()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Genre setGenre()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Genre getGenre()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public String setTitle()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public String getTitle()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Integer setTickets()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="1520" width="210" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="81" style="edgeStyle=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;shadow=0;endArrow=classicThin;endFill=1;" parent="1" source="56" target="47" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="56" value="ENUM : Ratings" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="560" y="1712" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="57" value="PG13&lt;br&gt;NC-42&lt;br&gt;R&lt;br&gt;PG&lt;br&gt;G&lt;br&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="560" y="1742" width="120" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="58" value="ENUM : Languages" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="691" y="1712" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="82" style="edgeStyle=none;html=1;entryX=0.59;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;shadow=0;endArrow=classicThin;endFill=1;" parent="1" source="59" target="47" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="59" value="HINDI&lt;br&gt;NEPALI&lt;br&gt;JAPANESE&lt;br&gt;ENGLISH&lt;br&gt;FRENCH" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="692" y="1741" width="120" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="80" style="edgeStyle=none;html=1;entryX=0.164;entryY=1.044;entryDx=0;entryDy=0;entryPerimeter=0;shadow=0;dashed=1;endArrow=diamond;endFill=1;" parent="1" source="60" target="26" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="60" value="Costumer Cart" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="-90" y="840" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="61" value="ArrayList Cart&lt;br&gt;&lt;br&gt;-----------------------------------------&lt;br&gt;Methods:&lt;br&gt;void makeRecepit(ArrayList Cart)" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="-120" y="870" width="180" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="87" style="edgeStyle=none;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;shadow=0;dashed=1;endArrow=diamond;endFill=1;" parent="1" source="62" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="220.00000000000023" y="910" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="62" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; private static final String Name&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; transient Scanner inputScanner&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; String password&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; Integer input&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ArrayList&amp;lt;Movie&amp;gt; moviesList&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ArrayList&amp;lt;Members&amp;gt; membersList&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ArrayList&amp;lt;Booker&amp;gt; bookerList&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ArrayList&amp;lt;ConessionsWorker&amp;gt; conessionersList&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; Integer ID&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="850" width="210" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="69" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;endArrow=diamond;endFill=1;entryX=0.382;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="65" edge="1" target="32">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="435" y="830" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="65" value="Booker" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="364" y="1340" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="67" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; private String password;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private String favoriteMovie;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer numOfTicketsSold;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private String movieSelect;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer inPin;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer ticketsSold;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="1370" width="210" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="72" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; private String favoiteSnack&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer numOfBeveragesSold&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer numOfSnacksSold&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; private Integer inputPin&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="1370" width="240" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="74" value="ConessionsWorker" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="1340" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="90" value="Authentication" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="13" y="238" width="120" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="91" value="Methods :&amp;nbsp;&lt;br&gt;void start()&lt;br&gt;void indentifyPeople()" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="13" y="328" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="92" value="Scanner inputScanner&lt;br&gt;String username&lt;br&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="13" y="268" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="96" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; public void start()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void authBooker()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void BookerMenu()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void displayMovies()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void bookTicket()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void incrementNumOfTicketsSold(Integer tickets)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void checkout(Integer tickets)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void memberCheck(Integer tot)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void createBooker(ArrayList movieArrayList)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="339" y="1490" width="210" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="97" value="&lt;div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void start()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void authConnessioner()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void ConessionsMenu()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void buyConsessions()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void costumerTransactions(Integer sizeNum, Integer menuInt, Integer cosTot)&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void memberCheck(Integer tot)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="1470" width="240" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="98" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; public void start()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void authManager()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void managerMenu()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void addMovie()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void listMovies()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void listEmployees()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void removeMovie()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void addEmployee()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void removeEmployee()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void addMember()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public void listMembers()&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; public Integer getListSize(ArrayList list)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="100" y="1020" width="210" height="220" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
